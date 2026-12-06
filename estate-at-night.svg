@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Вороний Утёс ночью</title>
+  <desc id="desc">Старинная усадьба над заснеженным утёсом во время метели.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#182838"/><stop offset=".68" stop-color="#354554"/><stop offset="1" stop-color="#aab4b7"/></linearGradient>
+    <linearGradient id="fog" x2="0" y2="1"><stop stop-color="#9caeb3" stop-opacity="0"/><stop offset="1" stop-color="#d3dbd8" stop-opacity=".58"/></linearGradient>
+    <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#35414a"/><stop offset="1" stop-color="#111a21"/></linearGradient>
+    <radialGradient id="moon"><stop stop-color="#e4dfc9" stop-opacity=".84"/><stop offset="1" stop-color="#d1d9d5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="900" height="520" fill="url(#sky)"/>
+  <circle cx="690" cy="128" r="95" fill="url(#moon)"/><circle cx="690" cy="128" r="34" fill="#e0dfd0" opacity=".7"/>
+  <path d="M0 265 125 207l80 39 124-94 83 58 91-62 128 91 100-60 169 68v170H0Z" fill="#283846" opacity=".68"/>
+  <path d="M0 350 144 280l103 48 120-104 112 79 100-39 135 83 118-48 68 30v191H0Z" fill="#202d37"/>
+  <path d="M0 370 150 315l81 30 93-79 83 54 87-69 110 87 91-21 126 61 79-34v156H0Z" fill="#75858a" opacity=".5"/>
+  <path d="M0 430 139 378l100 24 95-43 80 37 110-25 95 45 110-36 171 48v92H0Z" fill="url(#fog)"/>
+  <path d="m390 353 40-45 24 16 26-36 23 24 38-52 33 23 0 112H390Z" fill="#141d24"/>
+  <path d="M431 317h112v100H431z" fill="url(#stone)"/><path d="m418 320 67-58 69 58z" fill="#17222b"/>
+  <path d="M448 299h24v-42h34v42h23v-52h-81z" fill="#202d37"/>
+  <path d="M444 335h18v27h-18zm30 0h18v27h-18zm31 0h18v27h-18zm-56 48h20v34h-20zm42 0h20v34h-20z" fill="#d7b879" opacity=".76"/>
+  <path d="m399 416 143 0 91 79H294Z" fill="#121b21"/><path d="m294 495 153-23 186 24 267-37v61H0v-12z" fill="#dce3df" opacity=".7"/>
+  <g fill="#edf1ec" opacity=".7"><circle cx="128" cy="98" r="2"/><circle cx="243" cy="163" r="2"/><circle cx="356" cy="81" r="2"/><circle cx="538" cy="142" r="2"/><circle cx="789" cy="207" r="2"/><circle cx="840" cy="86" r="2"/><circle cx="90" cy="250" r="2"/><circle cx="312" cy="222" r="2"/><circle cx="615" cy="64" r="2"/><circle cx="748" cy="301" r="2"/></g>
+  <path d="M0 112c176 32 355-23 551 11s247 27 349 8M0 187c181 21 333-31 488 0s283 38 412 7M-20 286c177-12 331 28 501 8s280-15 456 6" fill="none" stroke="#e5ebea" stroke-opacity=".22" stroke-width="3"/>
+  <rect width="900" height="520" fill="url(#fog)" opacity=".22"/>
+</svg>

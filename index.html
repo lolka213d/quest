@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дело Вороньего Утёса — детективное расследование</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<div id="game" hidden>
+  <header class="hud">
+    <div class="brand">
+      <span class="brand-kicker">Дело № 07</span>
+      <span class="brand-title">Вороний Утёс</span>
+    </div>
+    <nav id="nav" aria-label="Разделы расследования">
+      <button data-a="tab" data-v="journal"><span class="ni">✦</span><span class="nl">Дело</span><i class="badge" data-badge="journal"></i></button>
+      <button data-a="tab" data-v="manor"><span class="ni">⌂</span><span class="nl">Усадьба</span></button>
+      <button data-a="tab" data-v="talk"><span class="ni">❝</span><span class="nl">Допросы</span><i class="badge" data-badge="talk"></i></button>
+      <button data-a="tab" data-v="board"><span class="ni">✣</span><span class="nl">Доска</span></button>
+      <button data-a="tab" data-v="accuse"><span class="ni">⚖</span><span class="nl">Обвинение</span></button>
+    </nav>
+    <div class="hud-right">
+      <div class="clock" title="Время в игре. Поезд придёт в 07:00">
+        <span class="clock-time" id="clockTime">22:30</span>
+        <span class="clock-sub" id="clockSub">до поезда 8:30</span>
+      </div>
+      <button class="icon-btn" data-a="hint" title="Подсказка (стоит времени)">?</button>
+      <button class="icon-btn" data-a="sound" id="soundBtn" title="Звук">♪</button>
+      <button class="icon-btn" data-a="menu" title="Меню">☰</button>
+    </div>
+  </header>
+  <div class="lead" id="lead"></div>
+  <main id="view" tabindex="-1"></main>
+</div>
+
+<div id="title" class="title-screen"></div>
+<div id="modal" class="modal" hidden></div>
+<div id="stamp" class="stamp-fx" aria-hidden="true"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js?v=5"></script>
+<script src="art.js?v=5"></script>
+<script src="app.js?v=5"></script>
+</body>
+</html>
