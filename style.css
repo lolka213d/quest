@@ -375,6 +375,7 @@ main { position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; paddin
 .accused:hover svg { filter: none; }
 .accused:hover .point { opacity: 1; }
 .accuse.argue .ac-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.ac-controls { display: flex; align-items: center; gap: 16px; }
 .ac-stage { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 24px; align-items: start; }
 .ac-portrait { position: sticky; top: 130px; position: relative; overflow: hidden; border: 1px solid var(--blood); border-radius: var(--r); box-shadow: var(--shadow), 0 0 40px #9c2b2433; }
 .ac-portrait svg { display: block; width: 100%; }

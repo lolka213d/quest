@@ -443,7 +443,7 @@ V.accuse = () => {
     const done = ACCUSE.steps.slice(0, S.acc.step).map((x) => `<div class="arg-done"><p class="claim">${x.claim}</p><p class="win">${x.win}</p></div>`).join("");
     return `
 <div class="accuse argue">
-  <div class="ac-top"><span class="kicker">Очная ставка · аргумент ${S.acc.step + 1} из ${ACCUSE.steps.length}</span>${strikes}</div>
+  <div class="ac-top"><span class="kicker">Очная ставка · аргумент ${S.acc.step + 1} из ${ACCUSE.steps.length}</span><div class="ac-controls"><button class="ghost" data-a="withdraw">Отозвать обвинение</button>${strikes}</div></div>
   <div class="ac-stage">
     <div class="ac-portrait">${ART.portrait("clara", "tense")}<div class="nameplate"><b>Клара Вонг</b><span>обвиняемая</span></div></div>
     <div class="ac-flow">
@@ -678,6 +678,7 @@ document.addEventListener("click", (e) => {
     case "evd": return openModal(`${evCard(v, "big")}<div class="modal-actions"><button class="primary" data-a="close">Закрыть</button></div>`, "reveal");
     case "accuse": return accuseWho(v);
     case "present": return openPicker("accuse");
+    case "withdraw": S.acc = { phase: "pick", step: 0 }; save(); return render();
     case "retry": S.strikes = 0; S.fails++; S.acc = { phase: "pick", step: 0 }; save(); return render();
     case "reveal": S.reveal++; Snd.fx("paper"); save(); render(); return scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
   }
