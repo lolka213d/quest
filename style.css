@@ -206,9 +206,9 @@ main { position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; paddin
 .floor-label { margin: 14px 0 6px; color: var(--muted); font: 11px var(--mono); letter-spacing: .14em; text-transform: uppercase; }
 .floor { display: grid; gap: 4px; padding: 4px; border: 2px solid var(--line-2); background: repeating-linear-gradient(45deg, #ffffff04 0 6px, transparent 6px 12px); }
 .f2 { grid-template-columns: 1.3fr 1fr; }
-.f1 { grid-template-columns: 1fr 1fr; grid-template-areas: "library study" "hall hall" "salon orangery"; }
+.f1 { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "library study" "hall hall" "salon orangery"; }
 .map-hall { display: grid; place-items: center; padding: 6px; color: #6f6352; font: 10px var(--mono); text-transform: uppercase; letter-spacing: .1em; }
-.map-room { display: grid; align-content: start; gap: 2px; min-height: 66px; padding: 8px; border: 1px solid var(--line-2); border-radius: 2px; background: var(--ink-3); text-align: left; transition: .15s; }
+.map-room { display: grid; align-content: start; gap: 2px; min-width: 0; min-height: 66px; padding: 8px; border: 1px solid var(--line-2); border-radius: 2px; background: var(--ink-3); text-align: left; overflow-wrap: anywhere; transition: .15s; }
 .map-room b { font: 700 14px/1.15 var(--serif); }
 .map-room small { color: var(--muted); font: 11px/1.25 var(--mono); }
 .map-room:hover { border-color: var(--brass); background: var(--ink-4); }
